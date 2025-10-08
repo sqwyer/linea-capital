@@ -12,8 +12,8 @@ export default function Home() {
           </div>
           <div className="hidden md:flex space-x-8">
             <a href="#home" className="text-gray-700 hover:text-[#4a7c71] transition">Home</a>
-            <a href="#services" className="text-gray-700 hover:text-[#4a7c71] transition">Services</a>
-            <a href="#criteria" className="text-gray-700 hover:text-[#4a7c71] transition">Investment Criteria</a>
+            <a href="#advisory" className="text-gray-700 hover:text-[#4a7c71] transition">Advisory</a>
+            <a href="#investments" className="text-gray-700 hover:text-[#4a7c71] transition">Investments</a>
             <a href="#case-studies" className="text-gray-700 hover:text-[#4a7c71] transition">Case Studies</a>
             <a href="#team" className="text-gray-700 hover:text-[#4a7c71] transition">Team</a>
             <a href="#contact" className="text-gray-700 hover:text-[#4a7c71] transition">Contact</a>
@@ -32,7 +32,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="max-w-3xl">
             <h1 className="text-5xl md:text-6xl font-light mb-6" style={{ color: '#1a1f4d' }}>
-              Strategic Capital<br />Solutions for<br />Middle-Market Firms
+              Capital Solutions<br />for Growing<br />Businesses
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
               Linea Capital is a private capital advisor providing tailored financial solutions 
@@ -123,12 +123,12 @@ export default function Home() {
           </h2>
           <div className="grid md:grid-cols-3 gap-12 text-white">
             <div>
-              <div className="text-5xl mb-4" style={{ color: '#4a7c71' }}>15+</div>
+              <div className="text-5xl mb-4" style={{ color: '#4a7c71' }}>30+</div>
               <h3 className="text-xl mb-2">Years Experience</h3>
               <p className="text-gray-300">Deep expertise in middle-market transactions</p>
             </div>
             <div>
-              <div className="text-5xl mb-4" style={{ color: '#4a7c71' }}>$500M+</div>
+              <div className="text-5xl mb-4" style={{ color: '#4a7c71' }}>$800M+</div>
               <h3 className="text-xl mb-2">Capital Deployed</h3>
               <p className="text-gray-300">Across diverse industries and structures</p>
             </div>
