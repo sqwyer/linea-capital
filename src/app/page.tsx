@@ -8,7 +8,7 @@ export default function Home() {
       <nav className="fixed w-full bg-white shadow-sm z-50">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <Image src="/logo-full.png" alt="Linea Capital" width={200} height={48} className="h-12" />
+            <Image src="/logo-full.png" alt="Linea Capital" width={1556} height={936} className="h-12 w-auto" />
           </div>
           <div className="hidden md:flex space-x-8">
             <a href="#home" className="text-gray-700 hover:text-[#4a7c71] transition">Home</a>
