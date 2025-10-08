@@ -60,7 +60,7 @@ export default function Home() {
       <section id="services" className="py-20 px-6">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-light mb-4 text-center" style={{ color: '#1a1f4d' }}>
-            Our Services
+            Advisory Services
           </h2>
           <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
             Two complementary business lines designed to support your growth
@@ -74,7 +74,7 @@ export default function Home() {
                 <span className="text-2xl" style={{ color: '#4a7c71' }}>●</span>
               </div>
               <h3 className="text-2xl font-semibold mb-4" style={{ color: '#1a1f4d' }}>
-                Middle-Market Capital Advisory
+                Strategic Capital Advisory
               </h3>
               <p className="text-gray-600 leading-relaxed mb-6">
                 Expert guidance for companies seeking capital solutions. We provide strategic 
@@ -97,10 +97,10 @@ export default function Home() {
                 <span className="text-2xl" style={{ color: '#1a1f4d' }}>●</span>
               </div>
               <h3 className="text-2xl font-semibold mb-4" style={{ color: '#1a1f4d' }}>
-                Private Capital Investment Sponsorship
+                Private Investment
               </h3>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Direct investment partnership for exceptional opportunities. We sponsor and 
+                Direct investment for exceptional opportunities. We sponsor and 
                 co-invest in businesses that align with our investment criteria and strategic vision.
               </p>
               <button 
